@@ -55,7 +55,7 @@
         "date-fns": "^3.6.0",
         "embla-carousel-react": "^8.5.2",
         "firebase": "^12.7.0",
-        "framer-motion": "^12.6.2",
+        "framer-motion": "^12.27.1",
         "input-otp": "^1.4.2",
         "leaflet": "^1.9.4",
         "lucide-react": "^0.484.0",
